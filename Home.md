@@ -8,7 +8,7 @@ App description
 
 Idea Proposal
 
-(including the testing of the idea, the persona etc.)
+[Idea Proposal google doc](https://docs.google.com/document/d/156QggpJp4NUTnlcYlch1Go-LcubRjUYt0kd1SDi-G0I/edit?usp=sharing)
 
 Calendar
 
