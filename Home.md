@@ -1,8 +1,8 @@
 
 
-App name
+SAMA RESTO ( Application de gestion de l'accés électronique au restaurant universitaire)
 
-Team
+Team 7
 
 App description
 
