@@ -11,7 +11,7 @@ Sama resto est une application qui permet de faciliter l'accés au restaurant un
 
 Idea Proposal
 
-[Idea Proposal google doc](https://docs.google.com/document/d/156QggpJp4NUTnlcYlch1Go-LcubRjUYt0kd1SDi-G0I/edit?usp=sharing)
+[Idea Proposal](https://docs.google.com/document/d/156QggpJp4NUTnlcYlch1Go-LcubRjUYt0kd1SDi-G0I/edit?usp=sharing)
 
 Calendar
 
