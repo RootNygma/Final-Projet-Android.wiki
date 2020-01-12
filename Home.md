@@ -14,7 +14,7 @@ Sama resto est une application qui permet de faciliter l'accés au restaurant un
 [Idea Proposal](https://docs.google.com/document/d/156QggpJp4NUTnlcYlch1Go-LcubRjUYt0kd1SDi-G0I/edit?usp=sharing)
 
 Calendar
-
+### Cahier de charge
 [Product Backlog Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)](https://docs.google.com/spreadsheets/d/1LGajMMG3Yvmx_qtb25kcvIex6vwet7TUr6dXwC9BjUQ/edit?usp=sharing)
 
 Architecture & Design
