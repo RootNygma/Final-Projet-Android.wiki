@@ -1,10 +1,13 @@
 
 
-SAMA RESTO ( Application de gestion de l'accés électronique au restaurant universitaire)
+# Application de gestion de l'accés électronique au restaurant universitaire : SAMA RESTO
 
-Team 7
+### # Team 7 
 
-App description
+### Description
+Sama resto est une application qui permet de faciliter l'accés au restaurant universitaire,avec l'integration d'un Lecteur de code QR pour remplacer les tickets.Seuls les téléphones mobiles prenant en charge la prise de photo vous permettent de lire rapidement les informations cachées derrière le code QR en quelques secondes seulement. De ce fait, vous pouvez .
+
+
 
 Idea Proposal
 
