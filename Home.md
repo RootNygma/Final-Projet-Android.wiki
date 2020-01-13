@@ -1,54 +1,48 @@
 
 
-# Application de gestion de l'accés électronique au restaurant universitaire : SAMA RESTO
+# SAMA RESTO
 
 ### # Team 7 
 
 ### Description
 Sama resto est une application qui permet de faciliter l'accés au restaurant universitaire,avec l'integration d'un Lecteur de code QR pour remplacer les tickets.Seuls les téléphones mobiles prenant en charge la prise de photo vous permettent de lire rapidement les informations cachées derrière le code QR en quelques secondes seulement. De ce fait , vous gagnez plus de temps en utilisant notre appli pour utiliser les services du restaurant.
 
-
-
 ### Idea Proposal
 
 [Idea Proposal](https://docs.google.com/document/d/156QggpJp4NUTnlcYlch1Go-LcubRjUYt0kd1SDi-G0I/edit?usp=sharing)
 
-Calendar
-### Cahier de charge
+### Calendar
+
+### Cahier des charges
 [Product Backlog Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)](https://docs.google.com/spreadsheets/d/1LGajMMG3Yvmx_qtb25kcvIex6vwet7TUr6dXwC9BjUQ/edit?usp=sharing)
 
-Architecture & Design
+### Architecture & Design
 
-Content
+### Contenu
 
-Sprint 1
-
-    Sprint planning
-    Scrum
-    Sprint demo - video and apk (or equivalent)
-    Spring retrospective
-
-Sprint 2
+### Sprint 1
 
     Sprint planning
     Scrum
     Sprint demo - video and apk (or equivalent)
     Spring retrospective
 
-Sprint 3
+### Sprint 2
 
     Sprint planning
     Scrum
     Sprint demo - video and apk (or equivalent)
     Spring retrospective
 
-Final presentation
+### Sprint 3
 
-Poster
+    Sprint planning
+    Scrum
+    Sprint demo - video and apk (or equivalent)
+    Spring retrospective
 
-Tools
-Pages 1
+### Final presentation
 
-    Home
+### Poster
 
-Clone this wiki locally
+### Tools
