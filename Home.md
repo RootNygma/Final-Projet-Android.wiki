@@ -3,6 +3,11 @@
 
 ### Team 7 
 
+### Membre de l'équipe
+_Abdoulaye DIAW et Ismael DIAKHABY, tous les deux étudiants en formation master Système d'information et Système réseau       à l'université Alioune DIOP de Bambey (UADB)_
+
+***
+
 ### Description
 Sama resto est une application qui permet de faciliter l'accés au restaurant universitaire,avec l'integration d'un Lecteur de code QR pour remplacer les tickets.Seuls les téléphones mobiles prenant en charge la prise de photo vous permettent de lire rapidement les informations cachées derrière le code QR en quelques secondes seulement. De ce fait , vous gagnez plus de temps en utilisant notre appli pour utiliser les services du restaurant.
 
