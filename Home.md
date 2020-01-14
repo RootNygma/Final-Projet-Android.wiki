@@ -1,5 +1,5 @@
 
-# SAMA RESTO
+# Restaurant CROUS
 
 ### Team 7 
 <table>
