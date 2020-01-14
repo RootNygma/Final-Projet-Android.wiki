@@ -33,8 +33,6 @@ Resto crous est une application innovante qui vise a automatiser le processus  d
 
 
 
-Sama resto est une application qui permet de faciliter l'accés au restaurant universitaire,avec l'integration d'un Lecteur de code QR pour remplacer les tickets.Seuls les téléphones mobiles prenant en charge la prise de photo vous permettent de lire rapidement les informations cachées derrière le code QR en quelques secondes seulement. De ce fait , vous gagnez plus de temps en utilisant notre appli pour utiliser les services du restaurant.
-
 ### Idée
 
 [Idea Proposal](https://docs.google.com/document/d/156QggpJp4NUTnlcYlch1Go-LcubRjUYt0kd1SDi-G0I/edit?usp=sharing)
