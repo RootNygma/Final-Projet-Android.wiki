@@ -10,7 +10,7 @@
    </tr>
    <tr>
        <td>Abdoulaye Diaw</td>
-       <td>Etudiant</td>
+       <td>Développeur , Scrum master</td>
        <td><a href="mailto:ablayediaw52@gmail.com">ablayediaw52@gmail.com</a></td>
        
 
@@ -18,7 +18,7 @@
 
    <tr>
        <td>Ismael Diakhaby</td>
-       <td>Etudiant</td>
+       <td>Développeur, Team Leader</td>
        <td><a href="mailto:leamsi0450@gmail.com">leamsi0450@gmail.com</a></td>
         
 
