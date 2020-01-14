@@ -31,6 +31,11 @@ _Abdoulaye DIAW et Ismael DIAKHABY, tous les deux étudiants en formation master
 ***
 
 ### Description
+
+Resto crous est une application innovante qui vise a automatiser le processus  d'acces aux services de  restauration a l'uadb afin d'ameliorer le quotidien des etudiants.  En effet en tant qu'etudiant nous sommes souvent confronte a des difficultes a l'alimentation. On note en exemple les horaires fixes pour l'achat des ticket, mais surtout la longue file d'attente due aux retard dans le processus de traitement des tickets papier. Notre application repond donc a ces problematique en numerisant l'ensemle des taches tels que l'achat des tickets qui se fait desormais en ligne, l'entree dans l'enceinte des restaurant qui se fait en une unique lecture de code barre. Nous souhaitons a travers cette application 
+
+
+
 Sama resto est une application qui permet de faciliter l'accés au restaurant universitaire,avec l'integration d'un Lecteur de code QR pour remplacer les tickets.Seuls les téléphones mobiles prenant en charge la prise de photo vous permettent de lire rapidement les informations cachées derrière le code QR en quelques secondes seulement. De ce fait , vous gagnez plus de temps en utilisant notre appli pour utiliser les services du restaurant.
 
 ### Idée
