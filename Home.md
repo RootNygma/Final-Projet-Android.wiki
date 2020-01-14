@@ -2,7 +2,27 @@
 # SAMA RESTO
 
 ### Team 7 
+<table>
+   <tr>
+       <th>Noms</th>
+       <th>Roles</th>
+       <th>Contacts</th>
+   </tr>
+   <tr>
+       <td>Abdoulaye Diaw</td>
+       <td>Etudiant</td>
+       <td><a href="#">leamsi0450@gmail.com</a></td>
 
+   </tr>
+
+   <tr>
+       <td>Ismael Diakhaby</td>
+       <td>Etudiant</td>
+       <td><a href="#">leamsi0450@gmail.com</a></td>
+
+   </tr>
+</table>
+## 
 ### Membre de l'équipe
 _Abdoulaye DIAW et Ismael DIAKHABY, tous les deux étudiants en formation master Système d'information et réseau       à l'université Alioune DIOP de Bambey (UADB)_
 
