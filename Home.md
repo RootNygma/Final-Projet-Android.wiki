@@ -24,11 +24,8 @@
 
    </tr>
 </table>
-## 
-### Membre de l'équipe
-_Abdoulaye DIAW et Ismael DIAKHABY, tous les deux étudiants en formation master Système d'information et réseau       à l'université Alioune DIOP de Bambey (UADB)_
 
-***
+
 
 ### Description
 
