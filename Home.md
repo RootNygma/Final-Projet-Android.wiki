@@ -43,6 +43,7 @@ Restaurant CROUS est une application innovante qui vise a automatiser le process
 [Product Backlog Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)](https://docs.google.com/spreadsheets/d/1LGajMMG3Yvmx_qtb25kcvIex6vwet7TUr6dXwC9BjUQ/edit?usp=sharing)
 
 ### Architecture & Design
+[Architecture & Design](https://docs.google.com/document/d/17lNrVCF4C0mb9EY9AkJ7lrKBw6Vh074SJrf-LfO4DZ4/edit)
 
 ### Contenu
 
