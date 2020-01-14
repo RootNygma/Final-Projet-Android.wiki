@@ -11,14 +11,16 @@
    <tr>
        <td>Abdoulaye Diaw</td>
        <td>Etudiant</td>
-       <td><a href="mailto:leamsi0450@gmail.com">leamsi0450@gmail.com</a></td>
+       <td><a href="mailto:ablayediaw52@gmail.com">ablayediaw52@gmail.com</a></td>
+       
 
    </tr>
 
    <tr>
        <td>Ismael Diakhaby</td>
        <td>Etudiant</td>
-        <td><a href="mailto:ablayediaw52@gmail.com">ablayediaw52@gmail.com</a></td>
+       <td><a href="mailto:leamsi0450@gmail.com">leamsi0450@gmail.com</a></td>
+        
 
    </tr>
 </table>
