@@ -23,6 +23,13 @@
         
 
    </tr>
+  <tr>
+       <td>Fatoumata Willane</td>
+       <td>Développeur</td>
+       <td><a href="mailto:fatoumatawillane@gmail.com">fatoumatawillane@gmail.com</a></td>
+        
+
+   </tr>
 </table>
 
 
