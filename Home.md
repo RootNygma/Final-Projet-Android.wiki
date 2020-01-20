@@ -29,7 +29,7 @@
 
 ### Description
 
-Restaurant CROUS est une application innovante qui vise a automatiser le processus  d’aces aux services de  restauration a l'UADB afin d’améliorer le quotidien des étudiants.  En effet en tant qu’étudiant nous sommes souvent confronte a des difficultés a l'alimentation. On note en exemple les horaires fixes pour l'achat des ticket, mais surtout la longue file d'attente due aux retard dans le processus de traitement des tickets papier. Notre application répond donc a ces problématique en numérisant l’ensemble des taches tels que l'achat des tickets qui se fait désormais en ligne, l’entrée dans l'enceinte des restaurant qui se fait en une unique lecture de code barre. Nous souhaitons a travers cette application rendre le plus convivial le séjour des étudiants dans l’université
+CROUS RESTO est une application innovante qui vise a automatiser le processus  d’aces aux services de  restauration a l'UADB afin d’améliorer le quotidien des étudiants.  En effet en tant qu’étudiant nous sommes souvent confronte a des difficultés a l'alimentation. On note en exemple les horaires fixes pour l'achat des ticket, mais surtout la longue file d'attente due aux retard dans le processus de traitement des tickets papier. Notre application répond donc a ces problématique en numérisant l’ensemble des taches tels que l'achat des tickets qui se fait désormais en ligne, l’entrée dans l'enceinte des restaurant qui se fait en une unique lecture de code barre. Nous souhaitons a travers cette application rendre le plus convivial le séjour des étudiants dans l’université
 
 
 
