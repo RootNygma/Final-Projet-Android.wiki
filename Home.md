@@ -35,8 +35,8 @@
 ***
 
 <p>
-    Team Photo:<br />
-    <img src="https://drive.google.com/drive/u/0/my-drive" alt="Photo de la team" title="Photo de la Team !" />
+    Team Photo:<br/>
+    <img src="https://drive.google.com/drive/u/0/my-drive" alt="Photo de la team" title="Photo de la Team !"/>
 </p>
 
 ### Description
@@ -59,21 +59,21 @@ CROUS RESTO est une application innovante qui vise a automatiser le processus  d
 
 ### Contenu
 
-### Sprint 1
+### Sprint 1 - 2 janvier au 27 janvier
 
     Sprint planning
     Scrum
     Sprint demo - video and apk (or equivalent)
     Spring retrospective
 
-### Sprint 2
+### Sprint 2 - 27 janvier au 3 fevrier
 
     Sprint planning
     Scrum
     Sprint demo - video and apk (or equivalent)
     Spring retrospective
 
-### Sprint 3
+### Sprint 3 - 3 fevrier au 10 fevrier
 
     Sprint planning
     Scrum
