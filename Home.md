@@ -35,8 +35,8 @@
 ***
 
 <p>
-    Team Photo:<br/>
-    <img src="https://drive.google.com/drive/u/0/my-drive" alt="Photo de la team" title="Photo de la Team !"/>
+    ## Team Photo <br/>
+    <img src="https://github.com/RootNygma/Final-Projet-Android/blob/master/Picture/imageWiki.png" alt="Photo de la team" title="Photo de la Team !"/>
 </p>
 
 ### Description
