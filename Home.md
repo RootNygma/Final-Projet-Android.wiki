@@ -35,7 +35,7 @@
 ***
 
 <p>
-    ## Team Photo <br/>
+    ## TEAM PHOTO <br/>
     <img src="https://github.com/RootNygma/Final-Projet-Android/blob/master/Picture/imageWiki.png" alt="Photo de la team" title="Photo de la Team !"/>
 </p>
 
