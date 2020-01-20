@@ -32,7 +32,12 @@
    </tr>
 </table>
 
+***
 
+<p>
+    Team Photo:<br />
+    <img src="https://drive.google.com/drive/u/0/my-drive" alt="Photo de la team" title="Photo de la Team !" />
+</p>
 
 ### Description
 
