@@ -65,7 +65,7 @@ CROUS RESTO est une application innovante qui vise a automatiser le processus  d
     US1 (Login) , US2 ( Dashboard), US4 (Afficher ticket) ,US5 (Menu)
     Scrum
     Sprint demo - video and apk (or equivalent)
-    Spring retrospective
+    [Spring Retrospective](https://github.com/RootNygma/Final-Projet-Android/wiki/Retrospective)
 
 ### Sprint 2 - 27 janvier au 3 fevrier
 
