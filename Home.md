@@ -50,7 +50,7 @@ CROUS RESTO est une application innovante qui vise a automatiser le processus  d
 [Idea Proposal](https://docs.google.com/document/d/156QggpJp4NUTnlcYlch1Go-LcubRjUYt0kd1SDi-G0I/edit?usp=sharing)
 
 ### Calendrier
-<p>
+
 [Sprint 1](https://calendar.google.com/calendar/r/week?pli=1&t=AKUaPmZt8J0Gs_LtDrnLZKU0X5pf4qhZ07B3bs5C9N2wDyxYD7isqB5RY-LAfg5Md2rwvdK5adbSlSmaP5uWdvyu4UoOBgAd5g%3D%3D)
 
 [Sprint 2](https://calendar.google.com/calendar/r/week/2020/1/27?pli=1&t=AKUaPmZt8J0Gs_LtDrnLZKU0X5pf4qhZ07B3bs5C9N2wDyxYD7isqB5RY-LAfg5Md2rwvdK5adbSlSmaP5uWdvyu4UoOBgAd5g%3D%3D)
