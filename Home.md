@@ -1,4 +1,3 @@
-
 # CROUS RESTO
 
 ### Team 7 
@@ -36,7 +35,7 @@
 
 <p>
     ## TEAM PHOTO <br/>
-    <img src="https://github.com/RootNygma/Final-Projet-Android/blob/master/Picture/imageWiki.png" alt="Photo de la team" title="Photo de la Team !"/>
+    <img src="https://drive.google.com/file/d/11hDq5laC5_LxwiaKpbPCkzaHM17l0Ytf/view?usp=sharing" alt="Photo de la team" title="Photo de la Team !"/>
 </p>
 
 ### Description
