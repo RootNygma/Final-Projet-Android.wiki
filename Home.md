@@ -33,10 +33,8 @@
 
 ***
 
-<p>
-    ## TEAM PHOTO <br/>
-    <img src="https://drive.google.com/file/d/11hDq5laC5_LxwiaKpbPCkzaHM17l0Ytf/view?usp=sharing" alt="Photo de la team" title="Photo de la Team !"/>
-</p>
+![imageWiki](https://user-images.githubusercontent.com/39277714/73067317-474adf00-3ea0-11ea-959f-ef4b7d620d38.png)
+
 
 ### Description
 
