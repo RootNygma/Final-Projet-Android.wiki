@@ -73,13 +73,15 @@ CROUS RESTO est une application innovante qui vise a automatiser le processus  d
 ### Sprint 2 - 27 janvier au 3 fevrier
 
     Sprint planning
+    US3(Payer tickets), US4(Acheter tickets)
     Scrum
     Sprint demo - video and apk (or equivalent)
     Spring retrospective
 
 ### Sprint 3 - 3 fevrier au 10 fevrier
-
+    US3(Payer tickets), US4(Acheter tickets), US7(Scanner tickets), US10()
     Sprint planning
+
     Scrum
     Sprint demo - video and apk (or equivalent)
     Spring retrospective
